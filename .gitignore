@@ -4,3 +4,10 @@ solutions/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+solutions/
+dataset/
+cache/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
